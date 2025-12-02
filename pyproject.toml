@@ -1,0 +1,18 @@
+[project]
+name = "cpd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pystray>=0.19.5",
+    "scheduler>=0.8.8",
+    "tkinterdnd2>=0.4.3",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.11.0",
+    "isort>=7.0.0",
+    "pyinstaller>=6.17.0",
+]
